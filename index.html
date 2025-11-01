@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Personal Blog</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>🌸 My Personal Blog</h1>
+    <p>Sharing my journey, projects, and thoughts with the world 🌍</p>
+    <input type="text" id="searchBar" placeholder="🔍 Search posts..." />
+  </header>
+
+  <section class="posts-section">
+    <h2>📰 Recent Posts</h2>
+    <div class="posts-container" id="postsContainer"></div>
+  </section>
+
+  <section id="postContent" class="post-content hidden">
+    <button class="back-btn" onclick="goBack()">← Back</button>
+    <div id="postDisplay"></div>
+
+    <!-- Comment Section -->
+    <div class="comment-container">
+      <h3>💬 Comments</h3>
+      <input type="text" id="username" placeholder="Your Name" />
+      <textarea id="usercomment" placeholder="Write a comment..."></textarea>
+      <button id="sendBtn">Send</button>
+      <button id="clearComments" class="clear-btn">Clear All Comments</button>
+      <div class="comment-list" id="commentList"></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 My Personal Blog | Designed by Sushma 💻</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
